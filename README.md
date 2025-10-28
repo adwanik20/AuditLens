@@ -38,10 +38,3 @@ Here’s a snapshot of the interactive Power BI dashboard built on top of the ML
 - `requirements.txt` — dependencies  
 - `README.md` — project overview  
 
----
-
-## ⚡ How to Run
-```bash
-git clone https://github.com/soham-tries/AuditLens-Anomaly-Detection-Predictive-Analytics-Dashboard.git
-cd AuditLens-Anomaly-Detection-Predictive-Analytics-Dashboard
-pip install -r requirements.txt
